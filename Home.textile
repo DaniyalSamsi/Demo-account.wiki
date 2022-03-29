@@ -1,1 +1,2 @@
-Welcome to the Demo-account wiki!
+<h1>Welcome to the Repo-06 wiki!</h1>
+<li><a href="https://github.com/aniyalSamsi/Demo-account/wiki/01.-Team-Information">Team Information</a></li>
