@@ -1,2 +1,5 @@
 <h1>Welcome to the Demo page!</h1>
-<li><a href="https://github.com/aniyalSamsi/Demo-account/wiki/01.-Team-Information">Team Information</a></li>
+|Sl.no|Name|Address|Hobby|Other|
+|-----|------------|-------|-------|-----------|
+|1)|Akash.N|silver opal,near convent school, keshwapur-Hubli|Listening to music|Dancing|
+|2)|Roshith.H|Golf link , keshwapur-Hubli|Playing video games|Eating|
